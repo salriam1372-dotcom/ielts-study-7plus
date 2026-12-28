@@ -1,0 +1,264 @@
+[
+  {
+    "day": 11,
+    "skill": "Writing",
+    "title": "Monthly library visits",
+    "image": "visuals/library-line.svg",
+    "alt": "Line graph: Jan, Feb, Mar, Apr; North 100,120,160,190; South 170,150,140,130. Units visits.",
+    "instructions": "Academic Task 1 practice (original data). Summarise the visual by selecting important features and making comparisons where relevant. Draft a clear introduction, overview and details; aim for around 150 words, without copying the model outline.",
+    "questions": [
+      {
+        "q": "What is a strong overview?",
+        "a": "North rose steadily whereas South fell; North overtook South in March.",
+        "why": "An overview communicates the main pattern rather than every number."
+      },
+      {
+        "q": "Which evidence belongs in the detail paragraphs?",
+        "a": "North gained 90 visits; South declined by 40. In January South led by 70, but by April North led by 60.",
+        "why": "Numbers and features support the overview. Check units, groups and chronology."
+      },
+      {
+        "q": "Draft your response and compare it with this outline.",
+        "a": "Introduction: paraphrase the visual title and units. Overview: North rose steadily whereas South fell; North overtook South in March. Details: North gained 90 visits; South declined by 40. In January South led by 70, but by April North led by 60.",
+        "why": "This is an instructional outline, not an official answer or band estimate."
+      }
+    ]
+  },
+  {
+    "day": 14,
+    "skill": "Listening",
+    "title": "Map labelling — community centre",
+    "image": "visuals/centre-map.svg",
+    "alt": "Six rooms in a two-row plan. North row A/B/C from west to east. South row D/E/F west to east. Central corridor. Main entrance south.",
+    "instructions": "Listen to the original narrated notice, then choose letters A–F. Each letter is used at most once. Open the transcript only after completing the questions.",
+    "questions": [
+      {
+        "q": "Reception",
+        "a": "B",
+        "why": "B is north of the corridor in the middle."
+      },
+      {
+        "q": "Café",
+        "a": "F",
+        "why": "F occupies the southeast corner."
+      },
+      {
+        "q": "Quiet study",
+        "a": "A",
+        "why": "A is west of B on the north side."
+      },
+      {
+        "q": "Workshop",
+        "a": "D",
+        "why": "D is the west room south of the corridor."
+      }
+    ],
+    "script": "Welcome to the community centre. From the main entrance, head north to the central corridor. Reception is directly north of the corridor in the middle room. If you are looking for the café, it is in the southeast corner room. The quiet study is west of reception. Our workshop is the west room south of the corridor. The other rooms are not needed for this exercise.",
+    "audio": "visuals/centre-map.mp3"
+  },
+  {
+    "day": 18,
+    "skill": "Writing",
+    "title": "Three modes of travel",
+    "image": "visuals/transport-bar.svg",
+    "alt": "Grouped bars: percentage of commuters by mode in town A and B. Bus A 40 B 20; car A 30 B 60; bicycle A 30 B 20.",
+    "instructions": "Academic Task 1 practice (original data). Summarise the visual by selecting important features and making comparisons where relevant. Draft a clear introduction, overview and details; aim for around 150 words, without copying the model outline.",
+    "questions": [
+      {
+        "q": "What is a strong overview?",
+        "a": "Bus is most common in A, while car dominates in B. A has a more balanced distribution.",
+        "why": "An overview communicates the main pattern rather than every number."
+      },
+      {
+        "q": "Which evidence belongs in the detail paragraphs?",
+        "a": "Car use in B is twice A (60% vs 30%); bus use in A is twice B (40% vs 20%). Bicycle use is 30% vs 20%.",
+        "why": "Numbers and features support the overview. Check units, groups and chronology."
+      },
+      {
+        "q": "Draft your response and compare it with this outline.",
+        "a": "Introduction: paraphrase the visual title and units. Overview: Bus is most common in A, while car dominates in B. A has a more balanced distribution. Details: Car use in B is twice A (60% vs 30%); bus use in A is twice B (40% vs 20%). Bicycle use is 30% vs 20%.",
+        "why": "This is an instructional outline, not an official answer or band estimate."
+      }
+    ]
+  },
+  {
+    "day": 20,
+    "skill": "Writing",
+    "title": "Student spending",
+    "image": "visuals/student-pie.svg",
+    "alt": "Pie chart: housing 45%, food 25%, transport 15%, other 15%.",
+    "instructions": "Academic Task 1 practice (original data). Summarise the visual by selecting important features and making comparisons where relevant. Draft a clear introduction, overview and details; aim for around 150 words, without copying the model outline.",
+    "questions": [
+      {
+        "q": "What is a strong overview?",
+        "a": "Housing accounted for the largest share; food ranked second and transport and other were equal.",
+        "why": "An overview communicates the main pattern rather than every number."
+      },
+      {
+        "q": "Which evidence belongs in the detail paragraphs?",
+        "a": "Housing exceeded food by 20 percentage points; housing and food combined made up 70%; the remaining categories totalled 30%.",
+        "why": "Numbers and features support the overview. Check units, groups and chronology."
+      },
+      {
+        "q": "Draft your response and compare it with this outline.",
+        "a": "Introduction: paraphrase the visual title and units. Overview: Housing accounted for the largest share; food ranked second and transport and other were equal. Details: Housing exceeded food by 20 percentage points; housing and food combined made up 70%; the remaining categories totalled 30%.",
+        "why": "This is an instructional outline, not an official answer or band estimate."
+      }
+    ]
+  },
+  {
+    "day": 22,
+    "skill": "Writing",
+    "title": "Course enrolment",
+    "image": "visuals/course-table.svg",
+    "alt": "Table: Economics 80,100,110; Design 90,85,75; Computing 60,95,135 for years 2023, 2024 and 2025.",
+    "instructions": "Academic Task 1 practice (original data). Summarise the visual by selecting important features and making comparisons where relevant. Draft a clear introduction, overview and details; aim for around 150 words, without copying the model outline.",
+    "questions": [
+      {
+        "q": "What is a strong overview?",
+        "a": "Computing grew fastest and overtook both other courses, while design was the only one to decline.",
+        "why": "An overview communicates the main pattern rather than every number."
+      },
+      {
+        "q": "Which evidence belongs in the detail paragraphs?",
+        "a": "Economics gained 30 students and computing gained 75. Design lost 15. In 2023 Design led (90), but Computing was highest in 2025 (135).",
+        "why": "Numbers and features support the overview. Check units, groups and chronology."
+      },
+      {
+        "q": "Draft your response and compare it with this outline.",
+        "a": "Introduction: paraphrase the visual title and units. Overview: Computing grew fastest and overtook both other courses, while design was the only one to decline. Details: Economics gained 30 students and computing gained 75. Design lost 15. In 2023 Design led (90), but Computing was highest in 2025 (135).",
+        "why": "This is an instructional outline, not an official answer or band estimate."
+      }
+    ]
+  },
+  {
+    "day": 25,
+    "skill": "Writing",
+    "title": "Rainwater collection process",
+    "image": "visuals/rain-process.svg",
+    "alt": "Six stages: roof collects rain, gutter directs water, mesh removes debris, tank stores water, pump moves water, garden is watered.",
+    "instructions": "Academic Task 1 practice (original data). Summarise the visual by selecting important features and making comparisons where relevant. Draft a clear introduction, overview and details; aim for around 150 words, without copying the model outline.",
+    "questions": [
+      {
+        "q": "What is a strong overview?",
+        "a": "The six-stage system collects rain, filters and stores it, then transfers it for garden use.",
+        "why": "An overview communicates the main pattern rather than every number."
+      },
+      {
+        "q": "Which evidence belongs in the detail paragraphs?",
+        "a": "First roof and gutter collect/direct the rain; next mesh removes debris before storage; finally the tank supplies water via a pump to the garden.",
+        "why": "Numbers and features support the overview. Check units, groups and chronology."
+      },
+      {
+        "q": "Draft your response and compare it with this outline.",
+        "a": "Introduction: paraphrase the visual title and units. Overview: The six-stage system collects rain, filters and stores it, then transfers it for garden use. Details: First roof and gutter collect/direct the rain; next mesh removes debris before storage; finally the tank supplies water via a pump to the garden.",
+        "why": "This is an instructional outline, not an official answer or band estimate."
+      }
+    ]
+  },
+  {
+    "day": 28,
+    "skill": "Writing",
+    "title": "Library redevelopment",
+    "image": "visuals/library-maps.svg",
+    "alt": "2020 and 2025 library plans. Both: books NW, reading NE, central corridor, south entrance. SW storage became café; SE study became group rooms.",
+    "instructions": "Academic Task 1 practice (original data). Summarise the visual by selecting important features and making comparisons where relevant. Draft a clear introduction, overview and details; aim for around 150 words, without copying the model outline.",
+    "questions": [
+      {
+        "q": "What is a strong overview?",
+        "a": "The library retained its layout and north-side functions but changed both southern rooms to new uses.",
+        "why": "An overview communicates the main pattern rather than every number."
+      },
+      {
+        "q": "Which evidence belongs in the detail paragraphs?",
+        "a": "Books and reading stayed in their northwest and northeast locations. In the southwest, storage was converted into a café; the southeast study room became group rooms. The corridor and south entrance remained unchanged.",
+        "why": "Numbers and features support the overview. Check units, groups and chronology."
+      },
+      {
+        "q": "Draft your response and compare it with this outline.",
+        "a": "Introduction: paraphrase the visual title and units. Overview: The library retained its layout and north-side functions but changed both southern rooms to new uses. Details: Books and reading stayed in their northwest and northeast locations. In the southwest, storage was converted into a café; the southeast study room became group rooms. The corridor and south entrance remained unchanged.",
+        "why": "This is an instructional outline, not an official answer or band estimate."
+      }
+    ]
+  },
+  {
+    "day": 31,
+    "skill": "Reading",
+    "title": "Diagram labelling — solar dryer",
+    "image": "visuals/dryer-diagram.svg",
+    "alt": "A bottom left air entry, B top transparent cover, C middle rack, D upper right air exit.",
+    "instructions": "Read the description and label A–D with NO MORE THAN TWO WORDS from the text. Cool air enters through the inlet near the bottom. The glazed cover at the top allows sunlight into the cabinet. Food is arranged on drying trays that leave gaps for air movement. Warmer moist air leaves through the upper outlet.",
+    "questions": [
+      {
+        "q": "A",
+        "a": "inlet",
+        "why": "The entry arrow at the bottom matches the inlet."
+      },
+      {
+        "q": "B",
+        "a": "glazed cover",
+        "why": "The upper transparent panel admits sunlight."
+      },
+      {
+        "q": "C",
+        "a": "drying trays",
+        "why": "The line points to the middle rack where food sits."
+      },
+      {
+        "q": "D",
+        "a": "outlet",
+        "why": "The upper exit is the outlet."
+      }
+    ]
+  },
+  {
+    "day": 35,
+    "skill": "Writing",
+    "title": "Workshops: participation and preference",
+    "image": "visuals/workshop-mixed.svg",
+    "alt": "Bar chart participants: January 40, February 60, March 80. Table preference: online 50%, in person 35%, hybrid 15%.",
+    "instructions": "Academic Task 1 practice (original data). Summarise the visual by selecting important features and making comparisons where relevant. Draft a clear introduction, overview and details; aim for around 150 words, without copying the model outline.",
+    "questions": [
+      {
+        "q": "What is a strong overview?",
+        "a": "Participation doubled over the three months, and online was the most popular format.",
+        "why": "An overview communicates the main pattern rather than every number."
+      },
+      {
+        "q": "Which evidence belongs in the detail paragraphs?",
+        "a": "Participation rose by 20 monthly (40 to 80). Online represented half of preferences; in-person 35%, hybrid 15%. The preference table does not establish a cause for the attendance trend.",
+        "why": "Numbers and features support the overview. Check units, groups and chronology."
+      },
+      {
+        "q": "Draft your response and compare it with this outline.",
+        "a": "Introduction: paraphrase the visual title and units. Overview: Participation doubled over the three months, and online was the most popular format. Details: Participation rose by 20 monthly (40 to 80). Online represented half of preferences; in-person 35%, hybrid 15%. The preference table does not establish a cause for the attendance trend.",
+        "why": "This is an instructional outline, not an official answer or band estimate."
+      }
+    ]
+  },
+  {
+    "day": 43,
+    "skill": "Reading",
+    "title": "Flow-chart completion — recycled paper",
+    "image": "visuals/paper-flow.svg",
+    "alt": "Four steps: collected paper; A blank; B blank; C blank. Sequence right then down then left.",
+    "instructions": "Read this process description and complete blanks A–C, using NO MORE THAN TWO WORDS from the text. Used paper is first collected. Sorting is the next stage and separates unsuitable material. The paper is then mixed with water during pulping. Finally, the liquid mixture is placed on a screen, pressed and dried; this final stage is sheet formation.",
+    "questions": [
+      {
+        "q": "A — stage after collection",
+        "a": "sorting",
+        "why": "“Sorting is the next stage.”"
+      },
+      {
+        "q": "B — mixing with water",
+        "a": "pulping",
+        "why": "The mixture of paper and water occurs during pulping."
+      },
+      {
+        "q": "C — final stage",
+        "a": "sheet formation",
+        "why": "The final phrase identifies this stage explicitly."
+      }
+    ]
+  }
+]

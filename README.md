@@ -1,2 +1,1 @@
-# ielts-study-7plus
-Independent 56-day IELTS Academic study studio. No login required.
+Independent IELTS Academic self-study: 56 days. Original practice materials and synthetic audio, not official IELTS content. Progress is stored locally in the browser; this static site needs no account.
